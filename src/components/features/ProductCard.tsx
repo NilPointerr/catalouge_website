@@ -78,15 +78,7 @@ export function ProductCard({ product }: ProductCardProps) {
                     <Heart className={cn("h-4 w-4", isWishlisted && "fill-current text-red-500")} />
                 </button>
 
-                {/* Quick Add (visible on hover) */}
-                <div className={cn(
-                    "absolute bottom-0 left-0 right-0 p-4 transition-transform duration-300",
-                    isHovered ? "translate-y-0" : "translate-y-full"
-                )}>
-                    <Button className="w-full" size="sm" disabled>
-                        Quick Add
-                    </Button>
-                </div>
+
             </Link>
 
             <div className="flex flex-1 flex-col p-4">

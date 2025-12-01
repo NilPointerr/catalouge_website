@@ -68,7 +68,7 @@ export default function Home() {
               <p className="text-sm text-muted-foreground">{product.category}</p>
               <div className="flex items-center justify-between mt-2">
                 <span className="font-bold">{product.price}</span>
-                <Button size="sm" variant="secondary" disabled>Add to Cart</Button>
+
               </div>
             </div>
           ))}

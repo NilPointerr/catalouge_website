@@ -105,9 +105,7 @@ export default function ProductPage({ params }: { params: { id: string } }) {
 
                     {/* Actions */}
                     <div className="flex gap-4">
-                        <Button size="lg" className="flex-1" disabled>
-                            Add to Cart
-                        </Button>
+
                         <Button size="lg" variant="outline" className="px-3">
                             <Heart className="h-5 w-5" />
                         </Button>
